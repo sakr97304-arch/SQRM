@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sakr97304-arch.github.io/sqrm/sitemap.xml
